@@ -1,0 +1,12 @@
+{
+  "name": "vlan-trunk-port-state-validator",
+  "version": "1.0.0",
+  "description": "Trunk 端口状态机与帧路径验证器(纯模拟,不产生真实网络流量)",
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
